@@ -1,0 +1,20 @@
+# JEE CRUD Products
+
+Projet CRUD Java EE utilisant :
+
+- JSP
+- Servlet
+- JDBC
+- MySQL
+- Architecture MVC
+- Apache Tomcat
+
+Fonctionnalités :
+- Ajouter produit
+- Modifier produit
+- Supprimer produit
+- Détail produit
+- Liste produits
+- Message de succès dynamique
+
+Auteur : Ton Nom
